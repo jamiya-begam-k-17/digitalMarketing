@@ -1,0 +1,40 @@
+{
+  "users": [
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "password"
+  },
+  {
+    "id": 2,
+    "username": "jamiya@gmail.com",
+    "password": "jamiya"
+  }
+],
+"campaigns": [
+    {
+      "id": 1,
+      "name": "New Year Promo",
+      "description": "A promotional campaign for New Year offers.",
+      "startDate": "2024-01-01",
+      "endDate": "2024-01-10",
+      "budget": 1000
+    },
+    {
+      "id": 2,
+      "name": "Summer Sale",
+      "description": "Campaign to promote summer discounts.",
+      "startDate": "2024-06-15",
+      "endDate": "2024-06-30",
+      "budget": 5000
+    },
+    {
+      "id": 3,
+      "name": "Black Friday Deals",
+      "description": "The biggest sale of the year with exclusive offers.",
+      "startDate": "2024-11-20",
+      "endDate": "2024-11-27",
+      "budget": 10000
+    }
+  ]
+}

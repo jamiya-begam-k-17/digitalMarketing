@@ -1,0 +1,67 @@
+.log{
+  background-color: #29457e;
+  
+}
+/* Style for the logout button */
+.logout-button {
+  background-color: #29457e !important; /* Force the background color */
+  color: white !important; /* Force white text */
+  border: none !important; /* No border */
+  padding: 16px 20px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+  background-color: #5c5babf3 !important; /* Force hover color */
+}
+
+.logout-button:active {
+  background-color: #003366 !important; /* Force active state */
+}
+.navbar .logout-button {
+  background-color: #29457e !important; 
+  color: white !important;
+  /* Other styles */
+}
+
+.nav-links {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+}
+
+.nav-links li {
+  margin-right: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+.nav-links {
+  list-style-type: none; /* Remove bullet points */
+  padding: 0;
+  margin: 0;
+  display: flex; /* Use flexbox for horizontal alignment */
+  justify-content: space-around; /* Space items evenly */
+  background-color: #29457e; /* Background color for the nav bar */
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links li a {
+  display: block;
+  padding: 14px 20px;
+  text-decoration: none;
+  color: white; /* Link color */
+  font-size: 18px; 
+}
+
+.nav-links li a:hover {
+  background-color: #5c5babf3; /* Change color on hover */
+  border-radius: 4px; /* Optional: Add rounded corners on hover */
+}
